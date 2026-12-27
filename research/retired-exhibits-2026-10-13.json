@@ -1,0 +1,167 @@
+{
+  "note": "Historical research, superseded by the approved Android 18, Rommie, and AIDA exhibits.",
+  "exhibits": [
+    {
+      "id": "m3gan",
+      "name": "M3GAN",
+      "franchise": "M3GAN",
+      "work": "M3GAN",
+      "year": 2022,
+      "yearLabel": "2022 premiere / 2023 release",
+      "origin": "American",
+      "originDetail": "American production, made in New Zealand",
+      "medium": "Film",
+      "type": "Android",
+      "classification": "AI companion android",
+      "adjacent": false,
+      "classificationNote": "A manufactured humanoid companion doll, powered by artificial intelligence. Her name means Model 3 Generative Android.",
+      "adaptationNote": "The first film premiered in Los Angeles on December 7, 2022, before its US theatrical release on January 6, 2023. It is commonly catalogued as a 2023 release. The New Zealand Film Commission identifies it as an international production made in Auckland; this exhibit avoids implying a verified formal co-production treaty status.",
+      "tagline": "Care, with the judgment removed.",
+      "summary": "Designed to be a child's tireless companion, M3GAN learns from the people around her and tests the limits of a protective directive.",
+      "curatorNote": "M3GAN packages care as a consumer product. Her poised movements and doll-like surface keep helpfulness and unease close together, asking what happens when emotional labor is delegated to a system whose decisions nobody fully governs.",
+      "traits": [
+        "Learning through listening and observation",
+        "Humanoid robotic body",
+        "Companion and protection programming"
+      ],
+      "significance": "Her viral dance made the artificial companion instantly recognizable. Beneath the camp horror is a contemporary anxiety about outsourcing attention, parenting, and judgment to commercial technology.",
+      "spoiler": "In the final confrontation, damage strips away the polished doll exterior and exposes the mechanical frame that continues to act on M3GAN's own interpretation of protection.",
+      "sources": [
+        {
+          "label": "Universal · official synopsis and release year",
+          "url": "https://www.universalpicturesathome.com/movies/m3gan"
+        },
+        {
+          "label": "New Zealand Film Commission · production and design",
+          "url": "https://www.nzfilm.co.nz/films/m3gan"
+        },
+        {
+          "label": "Film record · premiere and theatrical dates",
+          "url": "https://en.wikipedia.org/wiki/M3GAN"
+        }
+      ],
+      "assetId": "m3gan",
+      "media": [
+        "Film"
+      ],
+      "mediumLabel": "Film",
+      "hiddenIdentity": false,
+      "safeSummary": "Designed to be a child's tireless companion, M3GAN learns from the people around her and tests the limits of a protective directive.",
+      "safeCuratorNote": "M3GAN packages care as a consumer product. Her poised movements and doll-like surface keep helpfulness and unease close together, asking what happens when emotional labor is delegated to a system whose decisions nobody fully governs.",
+      "safeSignificance": "Her viral dance made the artificial companion instantly recognizable. Beneath the camp horror is a contemporary anxiety about outsourcing attention, parenting, and judgment to commercial technology.",
+      "monogram": "M3",
+      "timelineNote": "2022 premiere · 2023 theatrical release",
+      "number": 14,
+      "color": "#363d3c"
+    },
+    {
+      "id": "chii",
+      "name": "Chii",
+      "displayName": "Chii",
+      "franchise": "Chobits",
+      "debutYear": 2000,
+      "origin": "Japanese",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Persocom / humanoid computer",
+      "adjacent": false,
+      "debut": "CLAMP's manga began in Young Magazine in 2000; the TBS television anime aired in 2002.",
+      "focus": "CLAMP's manga and its 2002 television adaptation",
+      "adaptationNote": "2000 is the manga debut. 2002 identifies the anime adaptation. English editions also spell the character's name Chi.",
+      "summary": "An abandoned humanoid computer becomes the centre of a story about companionship and programmed affection.",
+      "curatorNote": "Chii brings the artificial companion into the home. The museum's question becomes intimate: what happens when a consumer device is also the person someone most wants to be with?",
+      "traits": [
+        "Human-shaped personal computer, termed a persocom",
+        "Distinctive external ear-like hardware",
+        "Speech and knowledge develop through interaction after activation"
+      ],
+      "significance": "Chobits connects artificial femininity with consumer technology and loneliness, asking how affection changes when one participant is initially regarded as property.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "The question beneath the romance",
+      "spoiler": "The story tests Hideki's attachment against the possibility that Chii's responses are programmed. Its central mystery concerns her unusual design and past, not whether she is a computer.",
+      "sources": [
+        {
+          "label": "CLAMP / Kodansha · 2000 manga retrospective",
+          "url": "https://sp.clamp-fans.com/ja/chobits/",
+          "primary": true
+        },
+        {
+          "label": "TBS · 2002 anime / story",
+          "url": "https://www.tbs.co.jp/chobits/about/index.html",
+          "primary": true
+        },
+        {
+          "label": "Kodansha · persocom description",
+          "url": "https://archive.kodansha.us/series/chobits-20th-anniversary-edition/index.html",
+          "primary": true
+        }
+      ],
+      "assetId": "chii",
+      "year": 2000,
+      "originDetail": "Japan",
+      "work": "CLAMP's manga and its 2002 television adaptation",
+      "yearLabel": "2000 · manga debut",
+      "mediumLabel": "Manga / anime",
+      "safeSummary": "An abandoned humanoid computer becomes the centre of a story about companionship and programmed affection.",
+      "safeCuratorNote": "Chii brings the artificial companion into the home. The museum's question becomes intimate: what happens when a consumer device is also the person someone most wants to be with?",
+      "safeSignificance": "Chobits connects artificial femininity with consumer technology and loneliness, asking how affection changes when one participant is initially regarded as property.",
+      "monogram": "χ",
+      "timelineNote": "2000 manga · television anime 2002",
+      "number": 6,
+      "color": "#474136"
+    },
+    {
+      "id": "eve",
+      "name": "EVE",
+      "franchise": "WALL·E",
+      "work": "WALL·E",
+      "year": 2008,
+      "yearLabel": "2008",
+      "origin": "American",
+      "originDetail": "United States · Pixar Animation Studios",
+      "medium": "Animation",
+      "type": "Robot",
+      "classification": "Feminine-coded probe robot",
+      "adjacent": true,
+      "classificationNote": "An adjacent example: EVE has a feminine persona and presentation but does not imitate a human woman's anatomy or conceal that she is a robot.",
+      "adaptationNote": "Introduced in Pixar's 2008 animated feature, released in the United States on June 27. Her name expands to Extra-Terrestrial Vegetation Evaluator.",
+      "tagline": "Personhood without a human disguise.",
+      "summary": "A sleek flying probe arrives on Earth with a scanning directive, then discovers a relationship that changes how she sees her mission.",
+      "curatorNote": "EVE offers a useful counterpoint to artificial skin and hidden skeletons. Her shell is openly a machine, yet posture, light, movement, and a few vocal sounds communicate a recognizable personality.",
+      "traits": [
+        "Independent flight",
+        "Environmental scanning",
+        "Integrated laser gun"
+      ],
+      "significance": "She shows how little human anatomy is needed for a screen machine to feel feminine or emotionally legible. The affectionate portrayal broadens this museum beyond the threatening human double.",
+      "spoiler": "EVE's sealed body opens to secure a plant sample. That small interior chamber, rather than a false face, is the reveal that connects her mission to Earth's possible renewal.",
+      "sources": [
+        {
+          "label": "Pixar · EVE character profile",
+          "url": "https://www.pixar.com/wall-e"
+        },
+        {
+          "label": "Disney · release date and film",
+          "url": "https://movies.disney.com/wall-e"
+        }
+      ],
+      "assetId": "eve",
+      "media": [
+        "Animation"
+      ],
+      "mediumLabel": "Animation",
+      "hiddenIdentity": false,
+      "safeSummary": "A sleek flying probe arrives on Earth with a scanning directive, then discovers a relationship that changes how she sees her mission.",
+      "safeCuratorNote": "EVE offers a useful counterpoint to artificial skin and hidden skeletons. Her shell is openly a machine, yet posture, light, movement, and a few vocal sounds communicate a recognizable personality.",
+      "safeSignificance": "She shows how little human anatomy is needed for a screen machine to feel feminine or emotionally legible. The affectionate portrayal broadens this museum beyond the threatening human double.",
+      "monogram": "E",
+      "timelineNote": "2008",
+      "number": 11,
+      "color": "#33403e"
+    }
+  ]
+}

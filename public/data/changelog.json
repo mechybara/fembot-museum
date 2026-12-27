@@ -1,0 +1,18 @@
+{
+  "lastUpdated": "2026-10-13",
+  "entries": [
+    {
+      "version": "1.0",
+      "date": "2026-10-13",
+      "title": "The initial exhibition.",
+      "changes": [
+        "Prepared CHASSIS — The Almost Human Fembot Museum — with fourteen exhibits across American and Japanese media.",
+        "Introduced search, filters, exhibit pages, a chronological timeline, and two-character comparison.",
+        "Added spoiler controls, locally saved favorites, and layouts for desktop and mobile visitors.",
+        "Included credited character images, research sources, and precise incarnation notes.",
+        "Redesigned the entrance with monumental typography, larger text, an uneven character-image band, and a selectable first encounter. Improved phone exhibit layouts and added motion that respects reduced-motion preferences.",
+        "Moved the @mechybara creator credit beneath the exhibition button on the left side of the footer so the Netlify pop-up does not cover it."
+      ]
+    }
+  ]
+}

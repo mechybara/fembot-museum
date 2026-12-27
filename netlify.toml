@@ -1,0 +1,3 @@
+# Static CHASSIS museum. Publish public/ with no build or Node server.
+[build]
+  publish = "public"

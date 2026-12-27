@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e8e9e5">
+  <meta name="description" content="CHASSIS — a curated interactive museum of artificial femininity. Explore fourteen iconic androids, cyborgs, and synthetic beings from American and Japanese media.">
+  <title>CHASSIS — The Almost Human Fembot Museum</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preload" href="/assets/fonts/boska-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CHASSIS home">CHASSIS</a>
+    <nav class="primary-nav" aria-label="Main navigation"><a href="#collection">Collection</a><a href="#timeline">Timeline</a><a href="#about">The idea</a></nav>
+    <a class="saved-link" href="#favorites" aria-label="My collection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="saved-label">My collection</span><span id="saved-count">0</span></a>
+  </header>
+  <div class="visitor-bar"><button id="spoiler-toggle" class="spoiler-toggle" role="switch" aria-checked="false" aria-label="Show spoilers"><span id="spoiler-label">Spoilers hidden</span><span class="switch-track" aria-hidden="true"><span></span></span></button></div>
+  <main id="main" tabindex="-1"><div class="loading"><h1>CHASSIS</h1><p>The gallery is opening.</p></div></main>
+  <div id="compare-tray" class="compare-tray" hidden></div>
+  <footer class="site-footer"><div class="footer-top"><div><h2>Look a little closer</h2><a class="cta" href="#collection">Begin the exhibition <span aria-hidden="true">↗</span></a><p class="creator-credit">by <a href="https://x.com/mechybara" target="_blank" rel="noopener noreferrer">mechybara</a> · <a href="https://github.com/mechybara/fembot-museum" target="_blank" rel="noopener noreferrer">GitHub</a></p></div><div class="footer-links"><a href="#timeline">Timeline</a><a href="#about">The idea & credits</a><a href="#changelog">Changelog & updates</a><a href="#home">Return to entrance</a></div></div><div class="footer-bottom"><p>An independent, unofficial exhibition.<br>Characters belong to their respective creators.</p><p>Last updated <time id="last-updated" datetime="2026-10-13">October 13, 2026</time></p></div><div class="footer-brand" aria-hidden="true">CHASSIS</div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">CHASSIS needs JavaScript to open its interactive collection. Please enable JavaScript and reload.</p></noscript>
+  <script>
+    if (location.protocol === 'file:') {
+      document.querySelector('#main').innerHTML = '<div class="loading"><h1>Open the museum preview.</h1><p style="margin-top:20px">The interactive catalog needs a local HTTP server. Run the command in README.md, then open the preview.</p><a class="cta" href="http://localhost:4173">Open localhost:4173 ↗</a></div>';
+    }
+  </script>
+</body>
+</html>
