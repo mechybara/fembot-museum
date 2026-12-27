@@ -1,0 +1,347 @@
+{
+  "researchDate": "2026-10-13",
+  "method": "Debut years use first Japanese publication/release, separately from adaptations. Origins describe production/creative origin, not in-world nationality. Curator notes and significance are original interpretation. Each factual classification and debut was checked against publisher, studio or developer sources. No image licenses are implied by the references.",
+  "exhibits": [
+    {
+      "id": "cutie-honey",
+      "name": "Honey Kisaragi",
+      "displayName": "Cutie Honey",
+      "franchise": "Cutie Honey",
+      "debutYear": 1973,
+      "origin": "Japan",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Transformation android",
+      "adjacent": false,
+      "debut": "Go Nagai's manga and Toei's television anime both began in 1973; the anime premiered on 13 October.",
+      "focus": "Original 1973 manga / television incarnation",
+      "adaptationNote": "This entry concerns the original Honey. Later manga, anime, and live-action retellings should not be treated as a single continuous biography.",
+      "summary": "A quick-changing heroine whose human appearance conceals a remarkable transformation machine.",
+      "curatorNote": "Honey makes transformation the spectacle itself: costume, profession and combat identity become things a body can manufacture. Her many guises turn femininity into both a performance and a source of agency.",
+      "traits": [
+        "Artificial human-shaped body created by Dr. Kisaragi",
+        "Internal Atmospheric Element Condenser constructs material from surrounding elements",
+        "Multiple disguises and specialized transformation forms"
+      ],
+      "significance": "At the meeting point of superhero action and the magical-girl transformation, Honey makes technological self-reinvention exuberant rather than purely uncanny.",
+      "hiddenIdentity": true,
+      "spoilerTitle": "A daughter, designed",
+      "spoiler": "After Dr. Kisaragi is killed, Honey learns that she is his android creation. The transformation device sought by Panther Claw is concealed inside her own body.",
+      "sources": [
+        {
+          "label": "Seven Seas · original manga / 1973 / android",
+          "url": "https://sevenseasentertainment.com/series/cutie-honey/",
+          "primary": true
+        },
+        {
+          "label": "Toei Animation · 1973 television archive",
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/honey/episode/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "motoko-kusanagi",
+      "name": "Motoko Kusanagi",
+      "displayName": "Motoko Kusanagi",
+      "franchise": "Ghost in the Shell",
+      "debutYear": 1989,
+      "origin": "Japan",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime",
+        "Film"
+      ],
+      "type": "Cyborg",
+      "classification": "Human / full-body cyborg",
+      "adjacent": true,
+      "debut": "Shirow Masamune's manga began serialization in 1989; Mamoru Oshii's animated film followed in 1995.",
+      "focus": "1989 manga origin; 1995 animated-film interpretation",
+      "adaptationNote": "1989 is the character's manga debut, not the film's date. The 1995 film, Stand Alone Complex television series, and later adaptations give the Major distinct histories and emphases.",
+      "summary": "A cybernetic investigator whose replaceable body makes the continuity of the self an open question.",
+      "curatorNote": "The Major's manufactured surface is not evidence that she was never human. She belongs here as a boundary case: a human cyborg whose professional capabilities make her own embodiment difficult to take for granted.",
+      "traits": [
+        "Full-body cybernetic prosthesis",
+        "Cyberbrain interfaces for networked investigation",
+        "Thermo-optical camouflage equipment"
+      ],
+      "significance": "Her story gives cyberpunk a precise philosophical tension: the body may be replaceable while memory, agency and personhood remain contested.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Beyond the shell",
+      "spoiler": "In the original manga, Motoko merges with a sentient life form and leaves Section 9; later volumes follow the consequences. The animated film adapts that encounter in its own continuity.",
+      "sources": [
+        {
+          "label": "Official franchise · manga begins in 1989 / cyborg",
+          "url": "https://theghostintheshell.jp/en/introduction/article/about-ghost-in-the-shell",
+          "primary": true
+        },
+        {
+          "label": "Official franchise · 1995 film",
+          "url": "https://theghostintheshell.jp/en/introduction/article/ghost-in-the-shell",
+          "primary": true
+        },
+        {
+          "label": "Official franchise · original manga",
+          "url": "https://theghostintheshell.jp/en/series/original_comic",
+          "primary": true
+        },
+        {
+          "label": "Official glossary · thermo-optical camouflage",
+          "url": "https://theghostintheshell.jp/introduction/article/thermal-optical-camo",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "alita",
+      "name": "Alita / Gally",
+      "displayName": "Alita / Gally",
+      "franchise": "Battle Angel Alita / Gunnm",
+      "debutYear": 1990,
+      "origin": "Japan",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime",
+        "Film"
+      ],
+      "type": "Cyborg",
+      "classification": "Human / rebuilt cyborg",
+      "adjacent": true,
+      "debut": "Yukito Kishiro's Japanese manga debuted in 1990; the Japanese OVA followed in 1993 and the American live-action film in 2019.",
+      "focus": "Original manga Alita, called Gally in Japanese",
+      "adaptationNote": "The 1993 Gunnm/Battle Angel OVA and Robert Rodriguez's 2019 Alita: Battle Angel are separate adaptations. The American film does not change the character's Japanese manga origin. This classification concerns the original series, not every development in its sequels.",
+      "summary": "Rebuilt from discarded remains, an amnesiac cyborg discovers that her body remembers how to fight.",
+      "curatorNote": "Alita's machinery is rarely a deception. It is a material fact of survival. Her reconstructed body can be damaged, exchanged and improved, but the search for a self cannot be completed by a mechanic.",
+      "traits": [
+        "Surviving biological person rebuilt with a cybernetic body",
+        "Replaceable bodies, including the Berserker body",
+        "Instinctively retained Panzer Kunst combat technique"
+      ],
+      "significance": "Alita shifts attention from whether a machine can become human to how a person rebuilds a life when the body is repairable and the past is missing.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Memory in motion",
+      "spoiler": "A desperate fight reawakens Alita's knowledge of Panzer Kunst before her personal memories return. Her talent makes the new body a route toward her lost history.",
+      "sources": [
+        {
+          "label": "Kodansha · original publication in 1990",
+          "url": "https://kodansha.us/series/battle-angel-alita/",
+          "primary": true
+        },
+        {
+          "label": "Kodansha · cyborg body / Panzer Kunst",
+          "url": "https://kodansha.us/book/battle-angel-alita-deluxe/",
+          "primary": true
+        },
+        {
+          "label": "Madhouse · 1993 OVA archive",
+          "url": "https://madhouse.co.jp/works/",
+          "primary": true
+        },
+        {
+          "label": "20th Century Studios · 2019 adaptation",
+          "url": "https://family.20thcenturystudios.com/movies/alita-battle-angel",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chii",
+      "name": "Chii",
+      "displayName": "Chii",
+      "franchise": "Chobits",
+      "debutYear": 2000,
+      "origin": "Japan",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Persocom / humanoid computer",
+      "adjacent": false,
+      "debut": "CLAMP's manga began in Young Magazine in 2000; the TBS television anime aired in 2002.",
+      "focus": "CLAMP's manga and its 2002 television adaptation",
+      "adaptationNote": "2000 is the manga debut. 2002 identifies the anime adaptation. English editions also spell the character's name Chi.",
+      "summary": "An abandoned humanoid computer becomes the centre of a story about companionship and programmed affection.",
+      "curatorNote": "Chii brings the artificial companion into the home. The museum's question becomes intimate: what happens when a consumer device is also the person someone most wants to be with?",
+      "traits": [
+        "Human-shaped personal computer, termed a persocom",
+        "Distinctive external ear-like hardware",
+        "Speech and knowledge develop through interaction after activation"
+      ],
+      "significance": "Chobits connects artificial femininity with consumer technology and loneliness, asking how affection changes when one participant is initially regarded as property.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "The question beneath the romance",
+      "spoiler": "The story tests Hideki's attachment against the possibility that Chii's responses are programmed. Its central mystery concerns her unusual design and past, not whether she is a computer.",
+      "sources": [
+        {
+          "label": "CLAMP / Kodansha · 2000 manga retrospective",
+          "url": "https://sp.clamp-fans.com/ja/chobits/",
+          "primary": true
+        },
+        {
+          "label": "TBS · 2002 anime / story",
+          "url": "https://www.tbs.co.jp/chobits/about/index.html",
+          "primary": true
+        },
+        {
+          "label": "Kodansha · persocom description",
+          "url": "https://archive.kodansha.us/series/chobits-20th-anniversary-edition/index.html",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kos-mos",
+      "name": "KOS-MOS",
+      "displayName": "KOS-MOS",
+      "franchise": "Xenosaga",
+      "debutYear": 2002,
+      "origin": "Japan",
+      "medium": "Game",
+      "media": [
+        "Game",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Mechanical combat android",
+      "adjacent": false,
+      "debut": "Xenosaga Episode I: Der Wille zur Macht released in Japan on 28 February 2002.",
+      "focus": "The original Xenosaga game trilogy",
+      "adaptationNote": "The Japanese game debut is 2002; the North American edition followed in 2003. Xenosaga: The Animation is a 2005 adaptation, not her first appearance.",
+      "summary": "A seemingly impassive combat system whose engineered calm conceals questions her makers cannot resolve.",
+      "curatorNote": "KOS-MOS pairs a carefully composed human face with an overtly instrumental purpose. Her design makes an unusually sharp distinction between simulated personality and whatever might exceed the specification.",
+      "traits": [
+        "Body composed of mechanical components, distinct from the setting's synthetic Realians",
+        "Simulated-personality operating system",
+        "Combat system developed by Vector to counter the Gnosis"
+      ],
+      "significance": "KOS-MOS stages a conflict between programmed priorities and attachment, placing the apparently perfect weapon beside the scientist who refuses to see only a weapon.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "A body can be revised",
+      "spoiler": "The trilogy gives KOS-MOS successive bodies. Episode III's official profile describes a new frame designed by Shion and Allen whose power exceeds its predecessor, while her unexplained behaviour remains unresolved.",
+      "sources": [
+        {
+          "label": "Monolith Soft · Episode I release date",
+          "url": "https://www.monolithsoft.co.jp/games/",
+          "primary": true
+        },
+        {
+          "label": "Bandai Namco · mechanical android / personality OS",
+          "url": "https://www.bandainamcoent.co.jp/cs/list/xenosaga1_2/character/kosmos.php",
+          "primary": true
+        },
+        {
+          "label": "Bandai Namco · Episode III body / identity",
+          "url": "https://www.bandainamcoent.co.jp/cs/list/xenosaga3/character/kosmos.php",
+          "primary": true
+        },
+        {
+          "label": "Toei · anime adaptation",
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/xenosaga/story/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "aigis",
+      "name": "Aigis",
+      "displayName": "Aigis",
+      "franchise": "Persona 3",
+      "debutYear": 2006,
+      "origin": "Japan",
+      "medium": "Game",
+      "media": [
+        "Game",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Anti-Shadow android",
+      "adjacent": false,
+      "debut": "Aigis appeared in Atlus's Persona 3, first released in Japan for PlayStation 2 in 2006.",
+      "focus": "Persona 3 and its later editions",
+      "adaptationNote": "Persona 3's original Japanese release is the debut used here. FES, Portable and Reload are later versions with differences in scenes and systems; the 2024 Episode Aigis is not her first appearance.",
+      "summary": "A purpose-built weapon whose capacity for bonds complicates the purpose assigned to her.",
+      "curatorNote": "Aigis wears her machinery in plain sight. That transparency removes the unmasking trick and leaves a more difficult question: can a being designed for one task choose what gives her existence meaning?",
+      "traits": [
+        "Kirijo Group Anti-Shadow Suppression Weapon",
+        "Visibly articulated artificial body",
+        "Human-like mind capable of summoning a Persona"
+      ],
+      "significance": "In a series built around relationships and inner selves, Aigis extends both to an artificial person rather than treating them as human privileges.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Beyond an assigned function",
+      "spoiler": "Aigis's ability to use a Persona makes her more than a mechanism in the game's own terms: Atlus explicitly links it to her human-like mind. Her artificial nature is openly disclosed, not a hidden-identity twist.",
+      "sources": [
+        {
+          "label": "G-MODE / Atlus · Aigis's 2006 debut",
+          "url": "https://info.gmodecorp.com/gmodearchives/atlus/persona3aegis/",
+          "primary": true
+        },
+        {
+          "label": "Atlus · anti-Shadow weapon / Persona",
+          "url": "https://persona.atlus.com/p3p/sp/index.html?lang=de",
+          "primary": true
+        },
+        {
+          "label": "Atlus · 2024 Episode Aigis",
+          "url": "https://atlus.com/episode-aigis-the-answer-official-streaming-guidelines/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "2b",
+      "name": "2B",
+      "displayName": "2B",
+      "franchise": "NieR:Automata",
+      "debutYear": 2017,
+      "origin": "Japan",
+      "medium": "Game",
+      "media": [
+        "Game",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "YoRHa combat android",
+      "adjacent": false,
+      "debut": "NieR:Automata released in Japan for PlayStation 4 on 23 February 2017.",
+      "focus": "The 2017 video game",
+      "adaptationNote": "The year refers to the original Japanese game release, not later ports or the television anime. The game distinguishes YoRHa androids from the opposing machine lifeforms.",
+      "summary": "An android soldier sent to reclaim Earth, carrying duty with an almost ceremonial composure.",
+      "curatorNote": "2B's restrained presentation gives feeling somewhere to accumulate. Surrounded by other manufactured beings, she unsettles the assumption that humanity has the sole claim on grief, ritual and loyalty.",
+      "traits": [
+        "YoRHa combat android body",
+        "Close-range blade combat paired with a ranged support Pod",
+        "Modular equipment and ability loadouts"
+      ],
+      "significance": "NieR:Automata places artificial beings on both sides of a war and makes the player's own repetition part of its inquiry into purpose and identity.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Orders and identity",
+      "spoiler": "The game's official premise warns that the war conceals a forgotten truth. Its later revelations reframe the androids' assigned purpose; this exhibit leaves those ending-specific identities to the game.",
+      "sources": [
+        {
+          "label": "Square Enix · Japanese release announcement",
+          "url": "https://blog.jp.square-enix.com/nier/title/nier_automata/index_11.html",
+          "primary": true
+        },
+        {
+          "label": "Square Enix · androids / combat / Pods",
+          "url": "https://na.store.square-enix-games.com/nier_-automata-game-of-the-yorha-edition",
+          "primary": true
+        },
+        {
+          "label": "PlatinumGames · developer's project archive",
+          "url": "https://www.platinumgames.com/works/nier-automata",
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

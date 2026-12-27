@@ -1,0 +1,60 @@
+{
+  "researchDate": "2026-10-13",
+  "integrationNote": "All entries below contain deliberate story spoilers; render titles and prose only while reveal mode is enabled. Preserve each named game/edition so later developments are not mistaken for the character's debut.",
+  "reveals": [
+    {
+      "id": "2b",
+      "spoilerTitle": "The executioner behind the designation",
+      "spoiler": "Late in NieR:Automata, A2 reveals that 2B is actually 2E: an executioner assigned to kill 9S whenever his investigations uncover forbidden truths. Their apparent first partnership is part of a repeated cycle of attachment, death and erased memory.",
+      "continuity": "NieR:Automata (2017 game), late Route C/D",
+      "source": {
+        "label": "Twinfinite · late-game identity explained",
+        "url": "https://twinfinite.net/features/nier-automata-story-and-all-endings-explained/"
+      },
+      "verification": "A2's disclosure and 2E designation explicitly appear in the article's Part Four. RPG Site's close reading independently discusses 2B's executioner role and recurring killing of 9S.",
+      "additionalSource": {
+        "label": "RPG Site · narrative close reading",
+        "url": "https://www.rpgsite.net/feature/5527-death-sex-and-love-a-closer-look-at-nier-automata"
+      }
+    },
+    {
+      "id": "kos-mos",
+      "spoilerTitle": "The will inside the weapon",
+      "spoiler": "In Xenosaga Episode III, KOS-MOS awakens with blue eyes, and T-elos reveals that Mary Magdalene's will resides inside her. The apparently purely mechanical weapon is also a vessel in the game's spiritual cosmology.",
+      "continuity": "Xenosaga Episode III (2006), Chapter 9",
+      "source": {
+        "label": "Neoseeker · Episode III scene transcript",
+        "url": "https://www.neoseeker.com/xenosaga-episode-iii/faqs/141726-xenosaga-ep3-script-a.html"
+      },
+      "verification": "The transcript explicitly marks KOS-MOS's eyes turning blue, followed by T-elos identifying Mary's will inside her; the Ohio State thesis independently recounts the revelation.",
+      "additionalSource": {
+        "label": "Ohio State thesis · Xenosaga analysis",
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1397573383&disposition=i"
+      },
+      "classificationNote": "Keep the base exhibit classified as mechanical android. This is a metaphysical narrative reveal, not evidence that her chassis was built from a human body; T-elos is the distinct body-linked figure."
+    },
+    {
+      "id": "aigis",
+      "spoilerTitle": "The self she tried to cast away",
+      "spoiler": "In Episode Aigis, Metis is revealed as the emotional part of Aigis that she rejected after the protagonist's death. Aigis accepts this other self back, choosing to live with grief and attachment rather than retreat into the role of an unfeeling machine.",
+      "continuity": "Persona 3 Reload: Episode Aigis — The Answer (2024; remake of the FES epilogue)",
+      "source": {
+        "label": "The Escapist · Episode Aigis ending explained",
+        "url": "https://www.escapistmagazine.com/persona-3-reload-episode-aigis-ending-explained/"
+      },
+      "verification": "The ending article identifies Metis as Aigis's separated emotional self and describes their reintegration.",
+      "classificationNote": "The source's phrase human half concerns emotional identity. Do not claim that Aigis becomes biologically human."
+    }
+  ],
+  "optionalMainGameAigis": {
+    "id": "aigis",
+    "spoilerTitle": "A new resolve",
+    "spoiler": "After returning to the group on 30 December, Aigis's Persona transforms from Palladion into Athena. Her awakening makes inner change visible even while her body remains artificial.",
+    "continuity": "Persona 3 Reload (2024), 30 December story event",
+    "source": {
+      "label": "Neoseeker · December walkthrough",
+      "url": "https://www.neoseeker.com/persona-3-reload/walkthrough/December"
+    },
+    "verification": "The dated walkthrough explicitly records the Persona evolution during the evening meeting. The final sentence is curatorial interpretation."
+  }
+}

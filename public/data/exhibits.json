@@ -1,0 +1,820 @@
+{
+  "title": "CHASSIS",
+  "verified": "2026-10-13",
+  "datePolicy": "Original character debut or first release of the specified adaptation; later adult incarnations and reference-image dates are identified separately.",
+  "exhibits": [
+    {
+      "id": "motoko",
+      "name": "Motoko Kusanagi",
+      "displayName": "Motoko Kusanagi",
+      "franchise": "Ghost in the Shell",
+      "debutYear": 1989,
+      "origin": "Japanese",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime",
+        "Film"
+      ],
+      "type": "Cyborg",
+      "classification": "Human / full-body cyborg",
+      "adjacent": true,
+      "debut": "Shirow Masamune's manga began serialization in 1989; Mamoru Oshii's animated film followed in 1995.",
+      "focus": "1989 manga origin; 1995 animated-film interpretation",
+      "adaptationNote": "1989 is the character's manga debut, not the film's date. The 1995 film, Stand Alone Complex television series, and later adaptations give the Major distinct histories and emphases.",
+      "summary": "A cybernetic investigator whose replaceable body makes the continuity of the self an open question.",
+      "curatorNote": "The Major's manufactured surface is not evidence that she was never human. She belongs here as a boundary case: a human cyborg whose professional capabilities make her own embodiment difficult to take for granted.",
+      "traits": [
+        "Full-body cybernetic prosthesis",
+        "Cyberbrain interfaces for networked investigation",
+        "Thermo-optical camouflage equipment"
+      ],
+      "significance": "Her story gives cyberpunk a precise philosophical tension: the body may be replaceable while memory, agency and personhood remain contested.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Beyond the shell",
+      "spoiler": "In the original manga, Motoko merges with a sentient life form and leaves Section 9; later volumes follow the consequences. The animated film adapts that encounter in its own continuity.",
+      "sources": [
+        {
+          "label": "Official franchise · manga begins in 1989 / cyborg",
+          "url": "https://theghostintheshell.jp/en/introduction/article/about-ghost-in-the-shell",
+          "primary": true
+        },
+        {
+          "label": "Official franchise · 1995 film",
+          "url": "https://theghostintheshell.jp/en/introduction/article/ghost-in-the-shell",
+          "primary": true
+        },
+        {
+          "label": "Official franchise · original manga",
+          "url": "https://theghostintheshell.jp/en/series/original_comic",
+          "primary": true
+        },
+        {
+          "label": "Official glossary · thermo-optical camouflage",
+          "url": "https://theghostintheshell.jp/introduction/article/thermal-optical-camo",
+          "primary": true
+        }
+      ],
+      "assetId": "motoko",
+      "year": 1989,
+      "originDetail": "Japan",
+      "work": "1989 manga origin; 1995 animated-film interpretation",
+      "yearLabel": "1989 · manga debut",
+      "mediumLabel": "Manga / anime",
+      "safeSummary": "A cybernetic investigator whose replaceable body makes the continuity of the self an open question.",
+      "safeCuratorNote": "The Major's manufactured surface is not evidence that she was never human. She belongs here as a boundary case: a human cyborg whose professional capabilities make her own embodiment difficult to take for granted.",
+      "safeSignificance": "Her story gives cyberpunk a precise philosophical tension: the body may be replaceable while memory, agency and personhood remain contested.",
+      "monogram": "M",
+      "timelineNote": "1989 manga · animated film 1995",
+      "number": 3,
+      "color": "#3c4341"
+    },
+    {
+      "id": "dolores",
+      "name": "Dolores Abernathy",
+      "franchise": "Westworld",
+      "work": "Westworld · HBO television series",
+      "year": 2016,
+      "yearLabel": "2016 · HBO incarnation",
+      "origin": "American",
+      "originDetail": "United States",
+      "medium": "Television",
+      "type": "Android",
+      "classification": "Host · artificial humanoid",
+      "adjacent": false,
+      "classificationNote": "A purpose-built host with programmed behavior and a manufactured body. Host construction changes across generations and bodies; the series includes both mechanical and more biological designs.",
+      "adaptationNote": "Dolores debuts in The Original on October 2, 2016. She is a character of HBO's reimagining, not a character debuting in Michael Crichton's 1973 film.",
+      "tagline": "Who gets to write a life?",
+      "summary": "A rancher's daughter at the center of a manufactured Western world, Dolores begins to question the repetitions and boundaries of her daily existence.",
+      "curatorNote": "Dolores turns the artificial woman from scenery into a point of view. Her carefully scripted gentleness makes the question of authorship unavoidable: who chose her role, and what would it take for her to choose another?",
+      "traits": [
+        "Scripted behavioral loops",
+        "Editable memory and personality",
+        "Repairable, replaceable host body"
+      ],
+      "significance": "Her story connects artificial consciousness with exploitation and self-determination. The host's body becomes a site of control, while memory offers the possibility of escaping an assigned role.",
+      "spoiler": "Early construction imagery and later repair scenes expose the mechanism under the rancher's daughter. The season-one finale connects her awakening to her recognition of an internal voice as her own.",
+      "sources": [
+        {
+          "label": "HBO press room · series and character",
+          "url": "https://www.hbomaxlapress.com/programming/search/231"
+        },
+        {
+          "label": "Creators interview · the 2016 reimagining",
+          "url": "https://www.fastcompany.com/3063743/HBOs-Westworld-Creators-Talk-AI-Sentience-And-Surveillance"
+        },
+        {
+          "label": "Character record · debut",
+          "url": "https://en.wikipedia.org/wiki/Dolores_Abernathy"
+        }
+      ],
+      "assetId": "dolores",
+      "media": [
+        "Television"
+      ],
+      "mediumLabel": "Television",
+      "hiddenIdentity": true,
+      "safeSummary": "A rancher's daughter at the center of a manufactured Western world, Dolores begins to question the repetitions and boundaries of her daily existence.",
+      "safeCuratorNote": "Dolores turns the Western’s familiar rancher’s daughter from scenery into a point of view. Her carefully scripted gentleness makes the question of authorship unavoidable: who chose her role, and what would it take for her to choose another?",
+      "safeSignificance": "Her story connects consciousness with exploitation and self-determination. Memory offers the possibility of escaping an assigned role.",
+      "monogram": "D",
+      "timelineNote": "2016 · HBO incarnation",
+      "number": 13,
+      "color": "#3b3b36"
+    },
+    {
+      "id": "2b",
+      "name": "2B",
+      "displayName": "2B",
+      "franchise": "NieR:Automata",
+      "debutYear": 2017,
+      "origin": "Japanese",
+      "medium": "Game",
+      "media": [
+        "Game",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "YoRHa combat android",
+      "adjacent": false,
+      "debut": "NieR:Automata released in Japan for PlayStation 4 on 23 February 2017.",
+      "focus": "The 2017 video game",
+      "adaptationNote": "The year refers to the original Japanese game release, not later ports or the television anime. The game distinguishes YoRHa androids from the opposing machine lifeforms.",
+      "summary": "An android soldier sent to reclaim Earth, carrying duty with an almost ceremonial composure.",
+      "curatorNote": "2B's restrained presentation gives feeling somewhere to accumulate. Surrounded by other manufactured beings, she unsettles the assumption that humanity has the sole claim on grief, ritual and loyalty.",
+      "traits": [
+        "YoRHa combat android body",
+        "Close-range blade combat paired with a ranged support Pod",
+        "Modular equipment and ability loadouts"
+      ],
+      "significance": "NieR:Automata places artificial beings on both sides of a war and makes the player's own repetition part of its inquiry into purpose and identity.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "The executioner behind the designation",
+      "spoiler": "Late in NieR:Automata, A2 reveals that 2B is actually 2E: an executioner assigned to kill 9S whenever his investigations uncover forbidden truths. Their apparent first partnership is part of a repeated cycle of attachment, death and erased memory. NieR:Automata (2017 game), late Route C/D.",
+      "sources": [
+        {
+          "label": "Square Enix · Japanese release announcement",
+          "url": "https://blog.jp.square-enix.com/nier/title/nier_automata/index_11.html",
+          "primary": true
+        },
+        {
+          "label": "Square Enix · androids / combat / Pods",
+          "url": "https://na.store.square-enix-games.com/nier_-automata-game-of-the-yorha-edition",
+          "primary": true
+        },
+        {
+          "label": "PlatinumGames · developer's project archive",
+          "url": "https://www.platinumgames.com/works/nier-automata",
+          "primary": true
+        },
+        {
+          "label": "Twinfinite · late-game identity explained",
+          "url": "https://twinfinite.net/features/nier-automata-story-and-all-endings-explained/"
+        }
+      ],
+      "assetId": "2b",
+      "year": 2017,
+      "originDetail": "Japan",
+      "work": "The 2017 video game",
+      "yearLabel": "2017 · Japanese game debut",
+      "mediumLabel": "Game",
+      "safeSummary": "An android soldier sent to reclaim Earth, carrying duty with an almost ceremonial composure.",
+      "safeCuratorNote": "2B's restrained presentation gives feeling somewhere to accumulate. Surrounded by other manufactured beings, she unsettles the assumption that humanity has the sole claim on grief, ritual and loyalty.",
+      "safeSignificance": "NieR:Automata places artificial beings on both sides of a war and makes the player's own repetition part of its inquiry into purpose and identity.",
+      "monogram": "2B",
+      "timelineNote": "2017 game · anime adaptation 2023",
+      "number": 14,
+      "color": "#3a3d39"
+    },
+    {
+      "id": "pris",
+      "name": "Pris",
+      "franchise": "Blade Runner",
+      "work": "Blade Runner",
+      "year": 1982,
+      "yearLabel": "1982 · film incarnation",
+      "origin": "American",
+      "originDetail": "United States / Hong Kong production",
+      "medium": "Film",
+      "type": "Bioengineered",
+      "classification": "Nexus-6 replicant · bioengineered synthetic human",
+      "adjacent": true,
+      "classificationNote": "An adjacent synthetic being: a replicant is biological, not a metal robot beneath a skin covering.",
+      "adaptationNote": "This exhibit concerns Daryl Hannah's film incarnation. A different Pris appears in Philip K. Dick's 1968 novel Do Androids Dream of Electric Sheep?; the novel's Pris and Rachael are physically identical, unlike their film counterparts.",
+      "tagline": "The body is real. The ownership is manufactured.",
+      "summary": "A fugitive replicant in a rain-soaked Los Angeles, Pris unsettles the boundary between a manufactured product and a person seeking a future.",
+      "curatorNote": "Pris belongs at the edge of this museum's categories. Her artificiality is a matter of manufacture and imposed purpose, not exposed circuitry. The film's toy-like styling asks how easily an observer mistakes a person for an object.",
+      "traits": [
+        "Engineered biological body",
+        "Nexus-6 strength and agility",
+        "Deliberately limited lifespan"
+      ],
+      "significance": "Her inclusion challenges the easy equation of artificial woman and mechanical object. Blade Runner links designed bodies to labor, mortality, and the power to decide whose life counts.",
+      "spoiler": "Pris hides among Sebastian's manufactured figures before ambushing Deckard. The apparent doll becomes a dangerous, living body; her death reveals vulnerability rather than machinery.",
+      "sources": [
+        {
+          "label": "BFI · film, replicants and adaptation",
+          "url": "https://www.bfi.org.uk/features/blade-runner"
+        },
+        {
+          "label": "Film record · year and production origins",
+          "url": "https://en.wikipedia.org/wiki/Blade_Runner"
+        }
+      ],
+      "assetId": "pris",
+      "media": [
+        "Film"
+      ],
+      "mediumLabel": "Film",
+      "hiddenIdentity": false,
+      "safeSummary": "A fugitive replicant in a rain-soaked Los Angeles, Pris unsettles the boundary between a manufactured product and a person seeking a future.",
+      "safeCuratorNote": "Pris belongs at the edge of this museum's categories. Her artificiality is a matter of manufacture and imposed purpose, not exposed circuitry. The film's toy-like styling asks how easily an observer mistakes a person for an object.",
+      "safeSignificance": "Her inclusion challenges the easy equation of artificial woman and mechanical object. Blade Runner links designed bodies to labor, mortality, and the power to decide whose life counts.",
+      "monogram": "P",
+      "timelineNote": "1982 · film incarnation",
+      "number": 2,
+      "color": "#323c40"
+    },
+    {
+      "id": "t-x",
+      "name": "T-X",
+      "franchise": "Terminator",
+      "work": "Terminator 3: Rise of the Machines",
+      "year": 2003,
+      "yearLabel": "2003",
+      "origin": "American",
+      "originDetail": "United States / Germany / United Kingdom production",
+      "medium": "Film",
+      "type": "Android",
+      "classification": "Shape-shifting Terminator android",
+      "adjacent": false,
+      "classificationNote": "A mechanical endoskeleton beneath a liquid-metal exterior. Unlike flesh-covered Terminators, the T-X has no human biological component.",
+      "adaptationNote": "The T-X belongs to the 2003 film continuity. The Sarah Connor Chronicles follows a separate continuation of Terminator 2.",
+      "tagline": "An arsenal wearing a face.",
+      "summary": "Skynet's advanced infiltrator combines a changing exterior, an armored skeleton, and integrated weapons in one pursuit machine.",
+      "curatorNote": "The T-X makes the surface itself tactical. A familiar face and a shifting silhouette sit above hardware designed for domination; her most consequential reach extends beyond her body into other machines.",
+      "traits": [
+        "Liquid-metal exterior",
+        "Endoskeleton with built-in weaponry",
+        "Control of other machines"
+      ],
+      "significance": "The T-X recasts the franchise's imposing pursuer through feminine presentation, while expanding the threat from physical strength to technological control.",
+      "spoiler": "As her outer surface and limbs are damaged, the humanoid disguise gives way to a skeletal pursuer that continues moving toward its targets.",
+      "sources": [
+        {
+          "label": "Arnold Schwarzenegger · official filmography",
+          "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+        },
+        {
+          "label": "Film record · production origins",
+          "url": "https://en.wikipedia.org/wiki/Terminator_3:_Rise_of_the_Machines"
+        }
+      ],
+      "assetId": "t-x",
+      "media": [
+        "Film"
+      ],
+      "mediumLabel": "Film",
+      "hiddenIdentity": false,
+      "safeSummary": "Skynet's advanced infiltrator combines a changing exterior, an armored skeleton, and integrated weapons in one pursuit machine.",
+      "safeCuratorNote": "The T-X makes the surface itself tactical. A familiar face and a shifting silhouette sit above hardware designed for domination; her most consequential reach extends beyond her body into other machines.",
+      "safeSignificance": "The T-X recasts the franchise's imposing pursuer through feminine presentation, while expanding the threat from physical strength to technological control.",
+      "monogram": "X",
+      "timelineNote": "2003",
+      "number": 9,
+      "color": "#453b35"
+    },
+    {
+      "id": "alita",
+      "name": "Alita / Gally",
+      "displayName": "Alita / Gally",
+      "franchise": "Battle Angel Alita / Gunnm",
+      "debutYear": 1990,
+      "origin": "Japanese",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime",
+        "Film"
+      ],
+      "type": "Cyborg",
+      "classification": "Human / rebuilt cyborg",
+      "adjacent": true,
+      "debut": "Yukito Kishiro's Japanese manga debuted in 1990; the Japanese OVA followed in 1993 and the American live-action film in 2019.",
+      "focus": "Original manga Alita, called Gally in Japanese",
+      "adaptationNote": "The 1993 Gunnm/Battle Angel OVA and Robert Rodriguez's 2019 Alita: Battle Angel are separate adaptations. The American film does not change the character's Japanese manga origin. This classification concerns the original series, not every development in its sequels.",
+      "summary": "Rebuilt from discarded remains, an amnesiac cyborg discovers that her body remembers how to fight.",
+      "curatorNote": "Alita's machinery is rarely a deception. It is a material fact of survival. Her reconstructed body can be damaged, exchanged and improved, but the search for a self cannot be completed by a mechanic.",
+      "traits": [
+        "Surviving biological person rebuilt with a cybernetic body",
+        "Replaceable bodies, including the Berserker body",
+        "Instinctively retained Panzer Kunst combat technique"
+      ],
+      "significance": "Alita shifts attention from whether a machine can become human to how a person rebuilds a life when the body is repairable and the past is missing.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Memory in motion",
+      "spoiler": "A desperate fight reawakens Alita's knowledge of Panzer Kunst before her personal memories return. Her talent makes the new body a route toward her lost history.",
+      "sources": [
+        {
+          "label": "Kodansha · original publication in 1990",
+          "url": "https://kodansha.us/series/battle-angel-alita/",
+          "primary": true
+        },
+        {
+          "label": "Kodansha · cyborg body / Panzer Kunst",
+          "url": "https://kodansha.us/book/battle-angel-alita-deluxe/",
+          "primary": true
+        },
+        {
+          "label": "Madhouse · 1993 OVA archive",
+          "url": "https://madhouse.co.jp/works/",
+          "primary": true
+        },
+        {
+          "label": "20th Century Studios · 2019 adaptation",
+          "url": "https://family.20thcenturystudios.com/movies/alita-battle-angel",
+          "primary": true
+        }
+      ],
+      "assetId": "alita",
+      "year": 1990,
+      "originDetail": "Japan",
+      "work": "Original manga Alita, called Gally in Japanese",
+      "yearLabel": "1990 · manga debut",
+      "mediumLabel": "Manga / anime",
+      "safeSummary": "Rebuilt from discarded remains, an amnesiac cyborg discovers that her body remembers how to fight.",
+      "safeCuratorNote": "Alita's machinery is rarely a deception. It is a material fact of survival. Her reconstructed body can be damaged, exchanged and improved, but the search for a self cannot be completed by a mechanic.",
+      "safeSignificance": "Alita shifts attention from whether a machine can become human to how a person rebuilds a life when the body is repairable and the past is missing.",
+      "monogram": "G",
+      "timelineNote": "1990 manga · OVA 1993 · US film 2019",
+      "number": 4,
+      "color": "#42373b"
+    },
+    {
+      "id": "aida",
+      "name": "AIDA",
+      "aliases": "Artificially Intelligent Digital Assistant Mallory Jansen Life Model Decoy",
+      "franchise": "Agents of S.H.I.E.L.D.",
+      "work": "Marvel’s Agents of S.H.I.E.L.D. · season-four LMD incarnation",
+      "year": 2016,
+      "yearLabel": "2016 · television incarnation",
+      "origin": "American",
+      "originDetail": "United States · Marvel Television / ABC Studios",
+      "medium": "Television",
+      "media": [
+        "Television"
+      ],
+      "mediumLabel": "Television",
+      "type": "Android",
+      "classification": "Android · Life Model Decoy",
+      "adjacent": false,
+      "classificationNote": "Holden Radcliffe’s artificial intelligence installed in a manufactured humanlike body. This label describes her Life Model Decoy form; later forms are discussed only in the spoiler section.",
+      "adaptationNote": "An AI voice appears in the 2016 season-three finale, “Ascension.” Mallory Jansen’s embodied AIDA arrives in the season-four premiere, “The Ghost,” broadcast September 20, 2016. This is the television character, not the distinct A.I.D.A. introduced in the Squadron Supreme comics in 1985.",
+      "ageNote": "Adult-presenting synthetic woman. Her manufactured body is not claimed to have existed for eighteen years.",
+      "summary": "An assistant designed to protect human lives makes the distinction between service and obedience increasingly unstable.",
+      "curatorNote": "AIDA’s controlled gestures make the familiar face feel engineered. The performance asks us to notice the work of appearing ordinary: a pause, a measured response, an expression arriving at exactly the expected moment. Personhood begins where that performance stops being merely useful to someone else.",
+      "traits": [
+        "Artificial intelligence housed in a Life Model Decoy",
+        "Humanlike exterior over replaceable mechanical components",
+        "Programmed responses and precise physical coordination"
+      ],
+      "significance": "AIDA brings the human double into an espionage story, where resemblance is already a tool of trust and deception. Her assigned role as a helpful woman makes the conflict between designed purpose and agency especially pointed.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "The same face, a different kind of body",
+      "spoiler": "The first AIDA body is beheaded, but another model continues the project. Later, after her Madame Hydra role in the Framework, Project Looking Glass gives her an organic body as Ophelia. That later transformation changes the classification: the entire arc cannot be described as one unchanged mechanical android.",
+      "sources": [
+        {
+          "label": "Marvel · Mallory Jansen on the LMD storyline",
+          "url": "https://www.marvel.com/articles/tv-shows/this-week-in-marvel-s-agents-of-s-h-i-e-l-d-returns-with-a-lmd-uprising",
+          "primary": true
+        },
+        {
+          "label": "TVmaze · embodied debut / episode dates",
+          "url": "https://www.tvmaze.com/characters/279953/marvels-agents-of-shield-aida"
+        },
+        {
+          "label": "Character record · AI voice / LMD construction",
+          "url": "https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters#Aida_%22Ophelia%22_/_Madame_Hydra"
+        },
+        {
+          "label": "Producer Jeff Bell interview · later transformations (spoilers)",
+          "url": "https://www.etonline.com/tv/217559_agents_of_shield_boss_talks_finale_aida_and_ghost_rider",
+          "primary": true
+        }
+      ],
+      "assetId": "aida",
+      "monogram": "A",
+      "timelineNote": "2016 · AI voice and television LMD incarnation",
+      "color": "#393a35",
+      "number": 12
+    },
+    {
+      "id": "android-18",
+      "name": "Android 18",
+      "aliases": "Lazuli Jinzōningen 18 Artificial Human 18",
+      "franchise": "Dragon Ball",
+      "work": "Dragon Ball Super · adult, main-timeline incarnation",
+      "year": 1991,
+      "yearLabel": "1991 · original manga debut",
+      "origin": "Japanese",
+      "originDetail": "Japan · Akira Toriyama / Toei Animation",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime",
+        "Film",
+        "Game"
+      ],
+      "mediumLabel": "Manga / anime",
+      "type": "Cyborg",
+      "classification": "Human-origin cyborg · Artificial Human No. 18",
+      "adjacent": true,
+      "classificationNote": "Despite the familiar English name, Android 18 began as a human. Her enhanced body includes a perpetual energy reactor; she is not a wholly manufactured robot wearing a human disguise.",
+      "adaptationNote": "First appeared in Dragon Ball manga chapter 349 in 1991. This exhibit focuses on the adult main-timeline character in Dragon Ball Super, whose television anime began in 2015. The alternate-future version and Dragon Ball GT belong to different narrative contexts. The reference artwork depicts the same adult era in the 2015 film Resurrection “F”.",
+      "ageNote": "Adult incarnation: Dragon Ball Super, when she is Krillin’s wife and Marron’s mother. No unsupported numerical age is assigned.",
+      "summary": "A human transformed into a weapon, Android 18 builds a life that her inventor never intended for her.",
+      "curatorNote": "The name is a misdirection. Android 18 is a person altered by another person’s ambitions, not an imitation assembled from nothing. Her dry humor and everyday priorities make autonomy visible in small decisions as well as spectacular battles.",
+      "traits": [
+        "Human body enhanced by Dr. Gero",
+        "Perpetual energy reactor with effectively inexhaustible stamina",
+        "Enhanced strength, flight, and energy attacks"
+      ],
+      "significance": "She complicates the museum’s vocabulary: an “android” can be a cyborg, and a designated weapon can become a fighter, partner, and parent on her own terms.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "Removing the claim of ownership",
+      "spoiler": "After the Cell Games, Krillin asks Shenron to remove the explosive devices implanted in Androids 17 and 18. The wish removes a mechanism of control; it does not turn a fully mechanical robot into a human. Her later family life continues an existing humanity.",
+      "sources": [
+        {
+          "label": "Dragon Ball official · human origin / reactor / chapter 349",
+          "url": "https://en.dragon-ball-official.com/news/01_181.html",
+          "primary": true
+        },
+        {
+          "label": "Toei Animation · Miki Itō on the adult Super incarnation",
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/special/18.html",
+          "primary": true
+        },
+        {
+          "label": "Character record · 1991 debut / adaptation history",
+          "url": "https://en.wikipedia.org/wiki/Android_18"
+        }
+      ],
+      "assetId": "android-18",
+      "monogram": "18",
+      "timelineNote": "1991 manga debut · adult Super incarnation exhibited",
+      "color": "#d8d7ce",
+      "number": 5
+    },
+    {
+      "id": "kos-mos",
+      "name": "KOS-MOS",
+      "displayName": "KOS-MOS",
+      "franchise": "Xenosaga",
+      "debutYear": 2002,
+      "origin": "Japanese",
+      "medium": "Game",
+      "media": [
+        "Game",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Mechanical combat android",
+      "adjacent": false,
+      "debut": "Xenosaga Episode I: Der Wille zur Macht released in Japan on 28 February 2002.",
+      "focus": "The original Xenosaga game trilogy",
+      "adaptationNote": "The Japanese game debut is 2002; the North American edition followed in 2003. Xenosaga: The Animation is a 2005 adaptation, not her first appearance.",
+      "summary": "A seemingly impassive combat system whose engineered calm conceals questions her makers cannot resolve.",
+      "curatorNote": "KOS-MOS pairs a carefully composed human face with an overtly instrumental purpose. Her design makes an unusually sharp distinction between simulated personality and whatever might exceed the specification.",
+      "traits": [
+        "Body composed of mechanical components, distinct from the setting's synthetic Realians",
+        "Simulated-personality operating system",
+        "Combat system developed by Vector to counter the Gnosis"
+      ],
+      "significance": "KOS-MOS stages a conflict between programmed priorities and attachment, placing the apparently perfect weapon beside the scientist who refuses to see only a weapon.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "The will inside the weapon",
+      "spoiler": "In Xenosaga Episode III, KOS-MOS awakens with blue eyes, and T-elos reveals that Mary Magdalene's will resides inside her. The apparently purely mechanical weapon is also a vessel in the game's spiritual cosmology. Xenosaga Episode III (2006), Chapter 9.",
+      "sources": [
+        {
+          "label": "Monolith Soft · Episode I release date",
+          "url": "https://www.monolithsoft.co.jp/games/",
+          "primary": true
+        },
+        {
+          "label": "Bandai Namco · mechanical android / personality OS",
+          "url": "https://www.bandainamcoent.co.jp/cs/list/xenosaga1_2/character/kosmos.php",
+          "primary": true
+        },
+        {
+          "label": "Bandai Namco · Episode III body / identity",
+          "url": "https://www.bandainamcoent.co.jp/cs/list/xenosaga3/character/kosmos.php",
+          "primary": true
+        },
+        {
+          "label": "Toei · anime adaptation",
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/xenosaga/story/",
+          "primary": true
+        },
+        {
+          "label": "Neoseeker · Episode III scene transcript",
+          "url": "https://www.neoseeker.com/xenosaga-episode-iii/faqs/141726-xenosaga-ep3-script-a.html"
+        }
+      ],
+      "assetId": "kos-mos",
+      "year": 2002,
+      "originDetail": "Japan",
+      "work": "The original Xenosaga game trilogy",
+      "yearLabel": "2002 · Japanese game debut",
+      "mediumLabel": "Game",
+      "safeSummary": "A seemingly impassive combat system whose engineered calm conceals questions her makers cannot resolve.",
+      "safeCuratorNote": "KOS-MOS pairs a carefully composed human face with an overtly instrumental purpose. Her design makes an unusually sharp distinction between simulated personality and whatever might exceed the specification.",
+      "safeSignificance": "KOS-MOS stages a conflict between programmed priorities and attachment, placing the apparently perfect weapon beside the scientist who refuses to see only a weapon.",
+      "monogram": "K",
+      "timelineNote": "2002 Japan release · 2003 North America",
+      "number": 8,
+      "color": "#303c47"
+    },
+    {
+      "id": "cameron",
+      "name": "Cameron",
+      "franchise": "Terminator",
+      "work": "Terminator: The Sarah Connor Chronicles",
+      "year": 2008,
+      "yearLabel": "2008 · television debut",
+      "origin": "American",
+      "originDetail": "United States",
+      "medium": "Television",
+      "type": "Cyborg",
+      "classification": "Cyborg Terminator · artificial origin",
+      "adjacent": false,
+      "classificationNote": "Living tissue covers a metal endoskeleton. Called a cyborg in the franchise's vocabulary, Cameron was built as a machine; she is not a human converted into a cyborg. Android also describes her humanlike form.",
+      "adaptationNote": "First broadcast in the series pilot on January 13, 2008. This television continuity branches from Terminator 2 and does not follow Terminator 3's events. Avoid assigning an on-screen model number: the show leaves it unspecified.",
+      "tagline": "A protector learning the shape of a person.",
+      "summary": "An enigmatic new presence in John Connor's life, Cameron moves between everyday social routines and the extraordinary demands of survival.",
+      "curatorNote": "Cameron's restraint makes small gestures matter. Conversation, dance, and the attempt to fit in become as revealing as combat: the exhibition asks whether a convincingly performed feeling can be dismissed as merely an imitation.",
+      "traits": [
+        "Living tissue over metal endoskeleton",
+        "Adaptive social imitation",
+        "High-strength infiltration body"
+      ],
+      "significance": "Serial television gives the synthetic protector time to become strange in quieter ways. Cameron shifts the Terminator's question from whether a machine can protect someone to how anyone might recognize its inner life.",
+      "spoiler": "The pilot reveals that the apparently ordinary student is a Terminator sent to protect John. Later damage exposes the machinery under her face and body, making her ordinary appearance feel newly fragile.",
+      "sources": [
+        {
+          "label": "Summer Glau interview · performance and cyborg role",
+          "url": "https://www.gamesradar.com/exclusive_summer_glau_interview/"
+        },
+        {
+          "label": "Character record · construction and model ambiguity",
+          "url": "https://en.wikipedia.org/wiki/Cameron_%28Terminator%29"
+        },
+        {
+          "label": "Series record · debut and continuity",
+          "url": "https://en.wikipedia.org/wiki/Terminator%3A_The_Sarah_Connor_Chronicles"
+        }
+      ],
+      "assetId": "cameron",
+      "media": [
+        "Television"
+      ],
+      "mediumLabel": "Television",
+      "hiddenIdentity": true,
+      "safeSummary": "An enigmatic new presence in John Connor's life, Cameron moves between everyday social routines and the extraordinary demands of survival.",
+      "safeCuratorNote": "Cameron’s restraint makes small gestures matter. Conversation, dance, and the attempt to fit in become as revealing as combat. Her place in John Connor’s life is a mystery the pilot lets the viewer discover.",
+      "safeSignificance": "Serial television gives Cameron time to become strange in quieter ways. Her performance asks how anyone can recognize another person’s inner life.",
+      "monogram": "C",
+      "timelineNote": "2008 · television debut",
+      "number": 11,
+      "color": "#413b38"
+    },
+    {
+      "id": "aigis",
+      "name": "Aigis",
+      "displayName": "Aigis",
+      "franchise": "Persona 3",
+      "debutYear": 2006,
+      "origin": "Japanese",
+      "medium": "Game",
+      "media": [
+        "Game",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Anti-Shadow android",
+      "adjacent": false,
+      "debut": "Aigis appeared in Atlus's Persona 3, first released in Japan for PlayStation 2 in 2006.",
+      "focus": "Persona 3 and its later editions",
+      "adaptationNote": "Persona 3's original Japanese release is the debut used here. FES, Portable and Reload are later versions with differences in scenes and systems; the 2024 Episode Aigis is not her first appearance.",
+      "summary": "A purpose-built weapon whose capacity for bonds complicates the purpose assigned to her.",
+      "curatorNote": "Aigis wears her machinery in plain sight. That transparency removes the unmasking trick and leaves a more difficult question: can a being designed for one task choose what gives her existence meaning?",
+      "traits": [
+        "Kirijo Group Anti-Shadow Suppression Weapon",
+        "Visibly articulated artificial body",
+        "Human-like mind capable of summoning a Persona"
+      ],
+      "significance": "In a series built around relationships and inner selves, Aigis extends both to an artificial person rather than treating them as human privileges.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "The self she tried to cast away",
+      "spoiler": "In Episode Aigis, Metis is revealed as the emotional part of Aigis that she rejected after the protagonist's death. Aigis accepts this other self back, choosing to live with grief and attachment rather than retreat into the role of an unfeeling machine. Persona 3 Reload: Episode Aigis — The Answer (2024; remake of the FES epilogue).",
+      "sources": [
+        {
+          "label": "G-MODE / Atlus · Aigis's 2006 debut",
+          "url": "https://info.gmodecorp.com/gmodearchives/atlus/persona3aegis/",
+          "primary": true
+        },
+        {
+          "label": "Atlus · anti-Shadow weapon / Persona",
+          "url": "https://persona.atlus.com/p3p/sp/index.html?lang=de",
+          "primary": true
+        },
+        {
+          "label": "Atlus · 2024 Episode Aigis",
+          "url": "https://atlus.com/episode-aigis-the-answer-official-streaming-guidelines/",
+          "primary": true
+        },
+        {
+          "label": "The Escapist · Episode Aigis ending explained",
+          "url": "https://www.escapistmagazine.com/persona-3-reload-episode-aigis-ending-explained/"
+        }
+      ],
+      "assetId": "aigis",
+      "year": 2006,
+      "originDetail": "Japan",
+      "work": "Persona 3 and its later editions",
+      "yearLabel": "2006 · Japanese game debut",
+      "mediumLabel": "Game",
+      "safeSummary": "A purpose-built weapon whose capacity for bonds complicates the purpose assigned to her.",
+      "safeCuratorNote": "Aigis wears her machinery in plain sight. That transparency removes the unmasking trick and leaves a more difficult question: can a being designed for one task choose what gives her existence meaning?",
+      "safeSignificance": "In a series built around relationships and inner selves, Aigis extends both to an artificial person rather than treating them as human privileges.",
+      "monogram": "A",
+      "timelineNote": "2006 original game · Reload remake 2024",
+      "number": 10,
+      "color": "#3a4239"
+    },
+    {
+      "id": "cutie-honey",
+      "name": "Honey Kisaragi",
+      "displayName": "Cutie Honey",
+      "franchise": "Cutie Honey",
+      "debutYear": 1973,
+      "origin": "Japanese",
+      "medium": "Anime",
+      "media": [
+        "Manga",
+        "Anime"
+      ],
+      "type": "Android",
+      "classification": "Transformation android",
+      "adjacent": false,
+      "debut": "Go Nagai's manga and Toei's television anime both began in 1973; the anime premiered on 13 October.",
+      "focus": "Original 1973 manga / television incarnation",
+      "adaptationNote": "This entry concerns the original Honey. Later manga, anime, and live-action retellings should not be treated as a single continuous biography.",
+      "summary": "A quick-changing heroine whose human appearance conceals a remarkable transformation machine.",
+      "curatorNote": "Honey makes transformation the spectacle itself: costume, profession and combat identity become things a body can manufacture. Her many guises turn femininity into both a performance and a source of agency.",
+      "traits": [
+        "Artificial human-shaped body created by Dr. Kisaragi",
+        "Internal Atmospheric Element Condenser constructs material from surrounding elements",
+        "Multiple disguises and specialized transformation forms"
+      ],
+      "significance": "At the meeting point of superhero action and the magical-girl transformation, Honey makes technological self-reinvention exuberant rather than purely uncanny.",
+      "hiddenIdentity": true,
+      "spoilerTitle": "A daughter, designed",
+      "spoiler": "After Dr. Kisaragi is killed, Honey learns that she is his android creation. The transformation device sought by Panther Claw is concealed inside her own body.",
+      "sources": [
+        {
+          "label": "Seven Seas · original manga / 1973 / android",
+          "url": "https://sevenseasentertainment.com/series/cutie-honey/",
+          "primary": true
+        },
+        {
+          "label": "Toei Animation · 1973 television archive",
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/honey/episode/",
+          "primary": true
+        }
+      ],
+      "assetId": "cutie-honey",
+      "year": 1973,
+      "originDetail": "Japan",
+      "work": "Original 1973 manga / television incarnation",
+      "yearLabel": "1973 · manga debut",
+      "mediumLabel": "Manga / anime",
+      "safeSummary": "A heroine of many guises, caught between an ordinary life and the schemes of Panther Claw.",
+      "safeCuratorNote": "Honey makes transformation the spectacle itself. Her many guises turn femininity into both a performance and a source of agency; the question of what makes those changes possible belongs to her introduction.",
+      "safeSignificance": "At the meeting point of superhero action and the magical-girl transformation, Honey makes self-reinvention exuberant rather than purely uncanny.",
+      "monogram": "H",
+      "timelineNote": "1973 manga and television anime",
+      "number": 1,
+      "color": "#473739"
+    },
+    {
+      "id": "fembots",
+      "name": "The Fembots",
+      "franchise": "Austin Powers",
+      "work": "Austin Powers: International Man of Mystery",
+      "year": 1997,
+      "yearLabel": "1997",
+      "origin": "American",
+      "originDetail": "United States",
+      "medium": "Film",
+      "type": "Android",
+      "classification": "Gynoid assassins",
+      "adjacent": false,
+      "classificationNote": "Fully artificial, human-shaped robots deployed by Dr. Evil's organization.",
+      "adaptationNote": "These are the Austin Powers characters introduced in 1997. The term and television Fembots predate them: The Bionic Woman used fembots in its 1976 Kill Oscar story.",
+      "tagline": "A perfect disguise, with a punchline beneath.",
+      "summary": "A coordinated group of android agents turns the glamorous spy-film accessory into a literal weapon.",
+      "curatorNote": "Their identical styling makes femininity look mass-produced. The gag exaggerates the spy genre's suspicion that an alluring surface conceals a threat, while the visible hardware makes the metaphor bluntly physical.",
+      "traits": [
+        "Remote-controlled operation",
+        "Concealed gun mechanisms",
+        "Gas-dispensing hardware"
+      ],
+      "significance": "The films carried the word fembot into mainstream comedy. They also expose how often popular fiction imagines artificial femininity as standardized, decorative, and dangerous.",
+      "spoiler": "Austin reverses their seduction routine with his own performance. Their systems overload and their heads erupt, turning the polished disguise into a slapstick mechanical failure.",
+      "sources": [
+        {
+          "label": "Filmsite · Fembots and film history",
+          "url": "https://www.filmsite.org/robotsinfilm11.html"
+        },
+        {
+          "label": "Mental Floss · history of the term",
+          "url": "https://www.mentalfloss.com/language/slang/10-swingingest-austin-powers-slang-terms"
+        },
+        {
+          "label": "Film record · origin and release",
+          "url": "https://en.wikipedia.org/wiki/Austin_Powers%3A_International_Man_of_Mystery"
+        }
+      ],
+      "assetId": "fembots",
+      "media": [
+        "Film"
+      ],
+      "mediumLabel": "Film",
+      "hiddenIdentity": false,
+      "safeSummary": "A coordinated group of android agents turns the glamorous spy-film accessory into a literal weapon.",
+      "safeCuratorNote": "Their identical styling makes femininity look mass-produced. The gag exaggerates the spy genre's suspicion that an alluring surface conceals a threat, while the visible hardware makes the metaphor bluntly physical.",
+      "safeSignificance": "The films carried the word fembot into mainstream comedy. They also expose how often popular fiction imagines artificial femininity as standardized, decorative, and dangerous.",
+      "monogram": "F",
+      "timelineNote": "1997",
+      "number": 6,
+      "color": "#443c3a"
+    },
+    {
+      "id": "rommie",
+      "name": "Rommie",
+      "aliases": "Andromeda Ascendant Lexa Doig",
+      "franchise": "Andromeda",
+      "work": "Gene Roddenberry’s Andromeda · physical ship avatar",
+      "year": 2000,
+      "yearLabel": "2000 · physical avatar debut",
+      "origin": "American",
+      "originDetail": "United States / Canada co-production",
+      "medium": "Television",
+      "media": [
+        "Television"
+      ],
+      "mediumLabel": "Television",
+      "type": "Android",
+      "classification": "Android · embodied starship avatar",
+      "adjacent": false,
+      "classificationNote": "A physical android built by Seamus Harper from the Andromeda Ascendant’s AI. Rommie is distinct from the ship’s screen image and hologram, and develops a measure of independent identity.",
+      "adaptationNote": "The series began in 2000. This exhibit concerns Lexa Doig’s physical android avatar, completed in “To Loose the Fateful Lightning” (season 1, episode 3; October 16, 2000). Ship, hologram, and android are related manifestations, not interchangeable bodies.",
+      "ageNote": "Adult-presenting android avatar of an older ship intelligence. The newly constructed body does not have a documented human-equivalent age.",
+      "summary": "A warship acquires a human-sized body, and the freedom to disagree with herself.",
+      "curatorNote": "Rommie makes embodiment a conversation. The ship, its hologram, and its walking avatar can share an origin without sharing every judgment. The machinery beneath her face is the means by which a vast intelligence becomes a particular presence in the room.",
+      "traits": [
+        "Physical avatar able to operate away from the ship",
+        "Enhanced strength and diagnostic sensors",
+        "Links to ship systems alongside a distinct local personality"
+      ],
+      "significance": "Her story moves beyond the question of whether a machine can pass for human. It asks how physical experience creates individuality when several versions of a mind can meet, argue, and change.",
+      "hiddenIdentity": false,
+      "spoilerTitle": "What survives a body?",
+      "spoiler": "Rommie’s body is destroyed while she protects Harper in the season-four finale. Her damaged head and core AI survive, and Doyle later constructs a replacement body. Repair becomes a question of continuity: preserving the hardware is not the same as restoring a familiar self.",
+      "sources": [
+        {
+          "label": "Lexa Doig interview · ship / hologram / android",
+          "url": "https://www.littlereview.com/getcritical/interviews/doig.htm",
+          "primary": true
+        },
+        {
+          "label": "TVmaze · physical avatar episode and 2000 airdate",
+          "url": "https://www.tvmaze.com/seasons/1895/gene-roddenberrys-andromeda-season-1/episodeguide"
+        },
+        {
+          "label": "Character record · construction and continuity",
+          "url": "https://en.wikipedia.org/wiki/List_of_Andromeda_characters#Rommie_(Andromeda)"
+        },
+        {
+          "label": "Series record · US–Canadian production",
+          "url": "https://en.wikipedia.org/wiki/Andromeda_(TV_series)"
+        }
+      ],
+      "assetId": "rommie",
+      "monogram": "R",
+      "timelineNote": "2000 · physical android avatar",
+      "color": "#35403e",
+      "number": 7
+    }
+  ]
+}

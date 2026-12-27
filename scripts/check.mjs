@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {readFile,access} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const catalog=JSON.parse(await readFile(path.join(root,'public/data/exhibits.json'),'utf8'));
+const assets=JSON.parse(await readFile(path.join(root,'public/assets/assets.json'),'utf8'));
+const entries=catalog.exhibits;
+assert.equal(entries.length,14);
+assert.equal(new Set(entries.map(e=>e.id)).size,14);
+assert.equal(new Set(entries.map(e=>e.number)).size,14);
+for(const origin of ['American','Japanese'])assert.equal(entries.filter(e=>e.origin===origin).length,7);
+for(const e of entries){
+  for(const key of ['name','franchise','year','origin','originDetail','type','classification','curatorNote','significance','adaptationNote','spoiler'])assert.ok(e[key],`${e.id}: missing ${key}`);
+  assert.ok(e.sources.length>=2,`${e.id}: needs sources`);
+  assert.equal(e.traits.length,3,`${e.id}: three mechanical traits`);
+  for(const source of e.sources)assert.equal(new URL(source.url).protocol,'https:');
+  if(e.hiddenIdentity)for(const key of ['safeSummary','safeCuratorNote','safeSignificance'])assert.ok(e[key],`${e.id}: missing spoiler-safe ${key}`);
+  const a=assets[e.assetId];assert.ok(a,`${e.id}: missing image provenance`);
+  assert.ok(a.attribution&&a.sourcePage&&a.sourceImageUrl&&a.rights);
+  assert.equal(a.generated,false,`${e.id}: character reference is not generated`);
+  await access(path.join(root,'public',a.path.replace(/^\//,'')));
+}
+await access(path.join(root,'public/assets/entrance-study.webp'));
+assert.equal(entries.find(e=>e.id==='pris').type,'Bioengineered');
+assert.equal(entries.find(e=>e.id==='motoko').type,'Cyborg');
+assert.equal(entries.find(e=>e.id==='android-18').type,'Cyborg');
+assert.equal(entries.find(e=>e.id==='rommie').year,2000);
+assert.equal(entries.find(e=>e.id==='aida').type,'Android');
+console.log('PASS — 14 unique exhibits; 7 + 7 origins; sources, classifications, spoiler-safe fields, and all local image paths.');
