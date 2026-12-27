@@ -4,6 +4,8 @@ CHASSIS — The Almost Human Fembot Museum is an interactive museum of artificia
 
 This repository is the source for a static site. The live payload is the `public/` directory. There is no application backend, account system, database, or paid API.
 
+Live site: https://chassis-the-fembot-museum.netlify.app/
+
 Created by [mechybara](https://x.com/mechybara). Source: [github.com/mechybara/fembot-museum](https://github.com/mechybara/fembot-museum).
 
 ## Preview locally
